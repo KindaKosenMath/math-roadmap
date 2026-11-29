@@ -37,7 +37,6 @@
       font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
       color: var(--text-main);
       background-color: var(--bg-base);
-      /* 方眼グリッド背景 */
       background-image:
         linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
         linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
@@ -330,6 +329,13 @@
       margin-bottom: 8px;
     }
 
+    .roadmap-textbook {
+      font-size: 0.85rem;
+      color: var(--navy-main);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
     .topic-tags {
       display: flex;
       flex-wrap: wrap;
@@ -577,7 +583,7 @@
         <div class="section-label">02 / 5-YEAR ROADMAP</div>
         <h2 class="section-title">5年間の高専数学ロードマップ</h2>
         <p class="section-desc">
-          15歳から一つずつステップアップし、工学の現場で戦える武器を手に入れるまでの全体像です。
+          15歳から一つずつステップアップし、工学の現場で戦える武器を手に入れるまでの全体像です（科目名・使用教材の例は近大工高専の運用に基づきます）。
         </p>
       </div>
 
@@ -588,7 +594,8 @@
             <span>土台を固める</span>
           </div>
           <div class="roadmap-content">
-            <h3>基礎数学（中学の復習 ＋ 高校数学の主要単元を一気に習得）</h3>
+            <h3>数学1（中学の復習 ＋ 高校数学の主要単元を駆け抜ける）</h3>
+            <div class="roadmap-textbook">主な教材例：最新シリーズ、3ROUND ほか</div>
             <div class="topic-tags">
               <span class="topic-tag">展開・因数分解の復習</span>
               <span class="topic-tag">2次関数</span>
@@ -598,7 +605,7 @@
               <span class="topic-tag">場合の数・数列</span>
             </div>
             <div class="roadmap-note">
-              <strong>現場のリアル：</strong> 進度は速いですが、中学の復習から段階的に進みます。「わかる」だけでなく毎日手を動かして計算練習を積む習慣をつければ、中学時代の成績に関係なく大きく伸びます。
+              <strong>現場のリアル：</strong> 授業名は「数学1」でも、扱う範囲は高校の「数I」にとどまりません。進度は速いですが中学の復習から段階的に進むため、毎日手を動かして計算練習を積む習慣をつければ、中学時代の成績に関係なく大きく伸びます。
             </div>
           </div>
         </div>
@@ -609,7 +616,8 @@
             <span>大学数学への入口</span>
           </div>
           <div class="roadmap-content">
-            <h3>微分積分I・線形代数（変化を捉え、多次元のデータを扱う）</h3>
+            <h3>数学2・微積分学II ほか（微積分と行列・ベクトルへ突入）</h3>
+            <div class="roadmap-textbook">主な教材例：最新シリーズ、新微分積分、3ROUND ほか</div>
             <div class="topic-tags">
               <span class="topic-tag">極限・1変数の微分積分</span>
               <span class="topic-tag">逆三角関数・広義積分</span>
@@ -629,17 +637,18 @@
             <span>工学の最強の武器</span>
           </div>
           <div class="roadmap-content">
-            <h3>微分積分II・確率統計・応用数学（現象を数式で記述する）</h3>
+            <h3>微積分学II・解析学IV・応用数学・離散数学 ほか（現象を数式で記述する）</h3>
+            <div class="roadmap-textbook">主な教材例：新微分積分II、各種補助教材・演習プリント ほか</div>
             <div class="topic-tags">
               <span class="topic-tag">偏微分・重積分</span>
               <span class="topic-tag">微分方程式</span>
-              <span class="topic-tag">確率分布・推定と検定</span>
               <span class="topic-tag">ベクトル解析</span>
               <span class="topic-tag">フーリエ・ラプラス変換</span>
               <span class="topic-tag">複素解析</span>
+              <span class="topic-tag">離散数学・確率統計</span>
             </div>
             <div class="roadmap-note">
-              <strong>専門とのつながり：</strong> 波や熱の伝わり方、信号処理、自動制御、流体・電磁気の法則を数式で扱い、ものづくりや研究に応用するための核心ツールです。
+              <strong>専門とのつながり：</strong> 波や熱の伝わり方、信号処理、自動制御、流体・電磁気や情報・論理の法則を数式で扱い、ものづくりや研究に応用するための核心ツールです。
             </div>
           </div>
         </div>
@@ -706,7 +715,7 @@
           <div class="section-label" style="color: #fdba74;">04 / FOR TEACHERS &amp; TUTORS</div>
           <h3>中学校・学習塾の先生方へ</h3>
           <p>
-            高専では1年次の授業名が「数学1」となっていても、中身は高校の「数I」にとどまらず、関数・三角比・指数対数・数列まで一気に進む独自のカリキュラムを採用しています。
+            近大工高専でも1年次の科目名は「数学1」となっていますが、中身は高校の「数I」にとどまらず、関数・三角比・指数対数・数列まで一気に進む独自のカリキュラムを採用しています[cite: 4]。
           </p>
           <p>
             「受験向きの難問は苦手でも、手を動かして仕組みを作ることが好きな生徒」は、高専数学のスタイルと非常に相性が良く、入学後に大きく伸びるケースが多々あります。進路指導や学習サポートの参考にぜひご活用ください。
@@ -715,9 +724,9 @@
         <div class="teacher-points">
           <strong>進路指導・学習支援のチェックポイント</strong>
           <ul style="margin-top: 10px;">
-            <li>中学の計算単元（文字式・因数分解・方程式）の定着が最大の土台になります</li>
+            <li>中学の計算単元（文字式・展開・因数分解・方程式）の定着が最大の土台になります</li>
             <li>入学後は授業進度が速いため、日々の演習習慣（行動量）が重要になります</li>
-            <li>本校ではスタディサプリや生成AI活用ガイド、個別質問対応など学習フォロー体制を整えています</li>
+            <li>先生への質問に加えて、スタディサプリや生成AIを活用した予習・復習・間違い分析のサポート体制を整えています[cite: 5, 6, 7, 8]</li>
           </ul>
         </div>
       </div>
@@ -734,7 +743,7 @@
       <div>
         在校生向けポータル（教員一覧・使用教科書・AI学習法）は
         <a href="https://sites.google.com/ktc.ac.jp/kindai-kosen-math-education/home" target="_blank" rel="noopener" class="footer-link">既存の数学教室サイト</a>
-        をご覧ください。
+        をご覧ください[cite: 3, 4, 5]。
       </div>
     </div>
   </footer>
